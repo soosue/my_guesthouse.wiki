@@ -25,6 +25,7 @@
 
 ### 커밋 컨벤션
 - [Udacity Git Commit Style](https://udacity.github.io/git-styleguide) 을 따른다.
+    - 코드의 로직이 바뀌는 것이 아닌, 패키지 명 변경이나 변수 명 변경과 같은 사항은 chore 로 표기한다.
 
 ### URL 디자인
 - REST 를 따른다.
