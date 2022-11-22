@@ -37,7 +37,7 @@
 ### 코드 설계
 - OOP 를 지키도록 노력한다.
 - setter, getter 메서드를 되도록 사용하지 않는다. (feat. OOP)
-- lombok 을 사용하지 않는다.
+- lombok 의 @Data, @Setter 를 사용하지 않는다.
 - 패키지 구조는 도메인 별로 구성한다.
    ```
    member
