@@ -1,5 +1,5 @@
 ### 코드 컨벤션
-- [해당 컨벤션](https://phantom-quasar-da4.notion.site/d9320b5fc7754dce9aeb48f5f8b8d201) 을 따른다. ([Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) 와 [네이버 핵데이 컨벤션](https://naver.github.io/hackday-conventions-java) 을 참조하여 정리함)
+- [해당 컨벤션](https://enjoy-funny-happy.notion.site/d9320b5fc7754dce9aeb48f5f8b8d201) 을 따른다. ([Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) 와 [네이버 핵데이 컨벤션](https://naver.github.io/hackday-conventions-java) 을 참조하여 정리함)
 
 ### 깃 브랜치 전략
 - [Github flow](https://docs.github.com/en/get-started/quickstart/github-flow) 를 따른다.
