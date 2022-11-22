@@ -1,0 +1,10 @@
+- 테스트와 프로덕션 환경이 다를 경우 컬럼의 속성으로 인해 의도하지 않은 장애가 발생할 수 있다. 칼럼의 추가 속성 등을 함께 기재하면 좋을 것 같다.
+  - 환경 다르다는 얘기가 DB 종류가 다름을 이야기하는 것일까?
+- Id GenerationType 을 SEQUENCE 로 한 이유?
+  - 오라클이라서
+- url 카멜케이스 혹은 스네이크 케이스로 표현하는 건 어떤가?
+  - [google 검색 가이드](https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=ko) 에 의하면 - 를 장려한다.
+  - url-structure 는 url, url structure, structure 로 인식이 가능하지만
+  - url_structure 는 urlstructure 한 단어로 인식된다고 함.
+  - 저 둘 중 하나로 제안 주신 이유가 있는 걸까?
+- 롬복추가 good
